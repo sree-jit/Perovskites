@@ -1,0 +1,11 @@
+
+ase>=3.23
+numpy>=1.26
+scipy
+matplotlib
+pandas
+pymatgen
+phonopy
+scikit-learn
+pyyaml
+spglib
