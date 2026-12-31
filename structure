@@ -1,0 +1,67 @@
+
+perovskite-multiscale-modelling/
+│
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── structures/
+│   ├── perovskite_builder.py
+│   ├── crystal_structure.py
+│   ├── supercell_generator.py
+│   ├── lattice_optimization.py
+│   └── phase_structure.py
+│
+├── dft/
+│   ├── geometry_optimization.py
+│   ├── scf_calculation.py
+│   ├── band_structure.py
+│   ├── density_of_states.py
+│   ├── optical_properties.py
+│   └── spin_orbit_coupling.py
+│
+├── defects/
+│   ├── vacancy_generation.py
+│   ├── defect_formation_energy.py
+│   ├── defect_levels.py
+│   └── defect_migration.py
+│
+├── surfaces_interfaces/
+│   ├── surface_builder.py
+│   ├── interface_builder.py
+│   ├── grain_boundary.py
+│   └── surface_energy.py
+│
+├── molecular_dynamics/
+│   ├── aimd_simulation.py
+│   ├── thermal_stability.py
+│   ├── phase_transition.py
+│   └── ion_diffusion.py
+│
+├── phonons/
+│   ├── phonon_dispersion.py
+│   ├── vibrational_dos.py
+│   └── thermal_expansion.py
+│
+├── optoelectronics/
+│   ├── absorption_spectrum.py
+│   ├── dielectric_function.py
+│   ├── band_gap_analysis.py
+│   └── effective_mass.py
+│
+├── machine_learning/
+│   ├── mace_training.py
+│   ├── m3gnet_workflow.py
+│   ├── active_learning.py
+│   └── potential_validation.py
+│
+├── analysis/
+│   ├── structural_analysis.py
+│   ├── charge_density.py
+│   ├── rdf_analysis.py
+│   └── visualization.py
+│
+├── input/
+│   └── pseudopotentials/
+│
+└── output/
